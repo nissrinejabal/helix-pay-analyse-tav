@@ -41,8 +41,8 @@ L'IA a été utilisée comme assistant uniquement ; chaque proposition a été v
 ## Livrables
 
 - [Rapport complet](RAPPORT.md)
-- [One-pager pour la CTO (PDF)](onepager-HelixPay)
-- [Classeur TAV (Excel)](TAV_Workbook)
+- [One-pager pour la CTO (PDF)](onepager-HelixPay.pdf)
+- [Classeur TAV (Excel)](TAV_Workbook.xlsx)
 
 ## Ce que j'ai appris
 
